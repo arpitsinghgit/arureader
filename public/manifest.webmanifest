@@ -1,0 +1,14 @@
+{
+  "name": "AruReader",
+  "short_name": "AruReader",
+  "description": "A calm, local-first ebook reader for every format.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2eee5",
+  "theme_color": "#8a5a2b",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
